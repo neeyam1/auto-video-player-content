@@ -1,0 +1,19 @@
+{
+  "allowUserEdit": true,
+  "times": [
+    { "id": "morning", "time": "09:00" },
+    { "id": "night", "time": "21:00" }
+  ],
+  "videos": [
+    {
+      "id": "video1",
+      "title": "Video 1",
+      "url": "https://raw.githubusercontent.com/neeyam1/auto-video-player-content/main/videos/video1.mp4"
+    },
+    {
+      "id": "video2",
+      "title": "Video 2",
+      "url": "https://raw.githubusercontent.com/neeyam1/auto-video-player-content/main/videos/video2.mp4"
+    }
+  ]
+}
